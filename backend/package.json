@@ -1,7 +1,7 @@
 {
-  "name": "highway-delight-backend",
+  "name": "highway-delite-backend",
   "version": "1.0.0",
-  "description": "Backend for Highway Delight booking system",
+  "description": "Backend for Highway delite booking system",
   "main": "server.js",
   "type": "module",
   "scripts": {

@@ -1,4 +1,4 @@
-# Highway Delight - Booking Platform
+# Highway delite - Booking Platform
 
 A full-stack booking platform for travel experiences built with React, TypeScript, Express, and MongoDB.
 
@@ -38,7 +38,7 @@ A full-stack booking platform for travel experiences built with React, TypeScrip
 ### 1. Clone the repository
 ```bash
 git clone <your-repo-url>
-cd highwayDelight
+cd highwaydelite
 ```
 
 ### 2. Install Frontend Dependencies
@@ -63,12 +63,12 @@ VITE_API_URL=http://localhost:5000/api
 **Backend** - Create `backend/.env`:
 ```env
 PORT=5000
-MONGODB_URI=mongodb://localhost:27017/highway-delight
+MONGODB_URI=mongodb://localhost:27017/highway-delite
 ```
 
 For MongoDB Atlas (cloud), use:
 ```env
-MONGODB_URI=mongodb+srv://<username>:<password>@cluster.mongodb.net/highway-delight?retryWrites=true&w=majority
+MONGODB_URI=mongodb+srv://<username>:<password>@cluster.mongodb.net/highway-delite?retryWrites=true&w=majority
 ```
 
 ### 5. Start MongoDB
@@ -146,7 +146,7 @@ The system includes:
 ## Project Structure
 
 ```
-highwayDelight/
+highwaydelite/
 ├── backend/
 │   ├── models/
 │   │   ├── Experience.js

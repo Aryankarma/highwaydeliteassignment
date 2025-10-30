@@ -1,4 +1,4 @@
-# Highway Delight - Experience Booking Platform
+# Highway delite - Experience Booking Platform
 
 A fullstack web application for booking adventure and travel experiences across India.
 
@@ -24,7 +24,7 @@ A fullstack web application for booking adventure and travel experiences across 
 ## Project Structure
 
 ```
-highwayDelight/
+highwaydelite/
 ├── frontend/          # React + TypeScript frontend
 │   ├── src/
 │   │   ├── components/  # Reusable UI components
@@ -59,7 +59,7 @@ highwayDelight/
 1. **Clone the repository**
    ```bash
    git clone https://github.com/aryankarma/highwaydeliteassignment.git
-   cd highwayDelight
+   cd highwaydelite
    ```
 
 2. **Setup Backend**
@@ -78,8 +78,8 @@ highwayDelight/
    ```
 
 4. **Access the application**
-   - Frontend: https://highway-delite-assignment-khaki.vercel.app
-   - Backend API: https://highwaydeliteassignment-lbei.onrender.com
+   - Frontend: https://highwaydeliteassignment.vercel.app/
+   - Backend API: https://highwaydeliteassignment-j9ah.onrender.com
 
 ## API Endpoints
 
